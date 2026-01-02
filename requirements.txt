@@ -1,0 +1,10 @@
+sqlalchemy
+asyncpg
+python-dotenv
+alembic
+psycopg2-binary
+fastapi
+uvicorn
+httpx
+requests
+streamlit
